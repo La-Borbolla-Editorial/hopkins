@@ -9,6 +9,7 @@
     "Blaise Pascal",
     "C.S. Lewis",
     "Dante Gabriel Rosetti",
+    "Duane K. Caylor",
     "Dylan Thomas",
     "Edgar Allan Poe",
     "Emily Dickinson",
@@ -66,6 +67,7 @@
     2,
     1,
     2,
+    1,
     1,
     1,
     1,
@@ -158,6 +160,10 @@
     },
     {
       "author": "Dante Gabriel Rosetti",
+      "count": 1
+    },
+    {
+      "author": "Duane K. Caylor",
       "count": 1
     },
     {
